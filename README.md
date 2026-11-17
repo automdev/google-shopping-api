@@ -52,10 +52,13 @@ Scrape Google Shopping results via API and retrieve structured product listings 
 |---|---|---|---|---|
 | `query` | query | string | ✅ | Query to search on Google Shopping (product name, brand, category). |
 | `page` | query | number | — | Page number for pagination (1 = first page). |
-| `gl` | query | string | — | Country to use (two-letter country code, e.g. `us`, `fr`). |
-| `hl` | query | string | — | Language to use (two-letter language code, e.g. `en`, `fr`). |
 | `location` | query | string | — | Location to localize results (e.g. `New York, United States`). Generates a UULE parameter automatically. |
 | `uule` | query | string | — | Encoded location parameter (UULE). Use `location` instead if you don't have a pre-encoded value. |
+| `google_domain` | query | string | — | Google domain to use for the search. Defaults to `google.com`. |
+| `gl` | query | string | — | Country to use for the Google search. Two-letter country code (e.g. `us` for the United States, `uk` for United Kingdom, or `fr` for France). |
+| `hl` | query | string | — | Language to use for the Google search. Two or three-letter language code (e.g. `en`, `es`, `fr`), optionally followed by a region code (e.g. `en-gb`, `es-419`). |
+| `cr` | query | string | — | Limit results to one or more countries. Use `country{XX}` with `\|` as delimiter (e.g. `countryFR\|countryDE`). |
+| `lr` | query | string | — | Limit results to one or more languages. Use `lang_{xx}` with `\|` as delimiter (e.g. `lang_fr\|lang_de`). |
 | `safe` | query | string | — | Adult content filter. `active` enables Google SafeSearch; `off` disables it. Omit to use Google default. |
 
 ### Python example
