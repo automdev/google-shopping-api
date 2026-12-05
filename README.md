@@ -188,9 +188,9 @@ Example response from the API reference, abridged.
 | `search_parameters.hl` | string |  |
 | `search_parameters.page` | integer |  |
 | `search_parameters.type` | string |  |
-| `search_parameters.uule` | object |  |
+| `search_parameters.uule` | null |  |
 | `search_parameters.engine` | string |  |
-| `search_parameters.location` | object |  |
+| `search_parameters.location` | null |  |
 
 ## Code examples in other languages
 
